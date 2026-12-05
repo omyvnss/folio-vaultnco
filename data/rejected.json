@@ -17,22 +17,22 @@
   "moodie.blog": {
     "step": "live",
     "reason": "dead (ENOTFOUND)",
-    "at": "2026-11-27T01:41:42.446Z"
+    "at": "2026-12-05T00:54:08.963Z"
   },
   "tino.works": {
     "step": "live",
     "reason": "HTTP 403",
-    "at": "2026-11-27T01:41:42.530Z"
+    "at": "2026-12-05T00:54:09.139Z"
   },
   "535.studio": {
     "step": "live",
     "reason": "dead (ENOTFOUND)",
-    "at": "2026-11-27T01:41:42.780Z"
+    "at": "2026-12-05T00:54:09.210Z"
   },
   "serhii.be": {
     "step": "live",
     "reason": "dead (ENOTFOUND)",
-    "at": "2026-11-27T01:41:42.929Z"
+    "at": "2026-12-05T00:54:09.306Z"
   },
   "zaidmukaddam.com": {
     "step": "live",
@@ -42,7 +42,7 @@
   "giteshsarvaiya.co": {
     "step": "live",
     "reason": "dead (ENOTFOUND)",
-    "at": "2026-11-27T01:41:42.958Z"
+    "at": "2026-12-05T00:54:09.315Z"
   },
   "chanhdai.com": {
     "step": "review",
@@ -57,7 +57,7 @@
   "andrs.me": {
     "step": "live",
     "reason": "dead (ENOTFOUND)",
-    "at": "2026-11-27T01:41:42.978Z"
+    "at": "2026-12-05T00:54:09.383Z"
   },
   "min.dpaulos.pt": {
     "step": "live",
@@ -118,17 +118,17 @@
   "parth.ski": {
     "step": "live",
     "reason": "dead (certificate)",
-    "at": "2026-11-27T01:41:49.227Z"
+    "at": "2026-12-05T00:54:34.796Z"
   },
   "hiasmir.com": {
     "step": "live",
     "reason": "HTTP 522",
-    "at": "2026-11-27T01:41:49.386Z"
+    "at": "2026-12-05T00:54:34.925Z"
   },
   "liams.life": {
     "step": "live",
     "reason": "HTTP 404",
-    "at": "2026-11-27T01:41:49.582Z"
+    "at": "2026-12-05T00:54:35.232Z"
   },
   "bmrks.com": {
     "step": "review",
