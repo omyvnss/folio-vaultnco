@@ -1,7 +1,7 @@
 {
-  "count": 130,
+  "count": 131,
   "total": 161,
-  "updated": "2026-11-25T02:21:51.281Z",
+  "updated": "2026-12-08T06:05:42.964Z",
   "sites": [
     {
       "url": "nilseller.com",
@@ -869,6 +869,14 @@
       "added": "2026-11-25",
       "name": "Vitor Lourenço",
       "source": "sheet",
+      "score": 9
+    },
+    {
+      "url": "danielspatzek.com",
+      "date": "2026-12-08",
+      "added": "2026-12-08",
+      "name": "Daniel Spatzek",
+      "source": "ai",
       "score": 9
     }
   ]
