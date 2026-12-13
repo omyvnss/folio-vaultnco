@@ -52,7 +52,7 @@
   "6942020.xyz": {
     "step": "live",
     "reason": "HTTP 403",
-    "at": "2026-12-05T23:59:49.412Z"
+    "at": "2026-12-13T07:30:49.193Z"
   },
   "andrs.me": {
     "step": "live",
@@ -62,7 +62,7 @@
   "min.dpaulos.pt": {
     "step": "live",
     "reason": "dead (ENOTFOUND)",
-    "at": "2026-12-05T23:59:49.520Z"
+    "at": "2026-12-13T07:30:49.374Z"
   },
   "shadcn.com": {
     "step": "review",
