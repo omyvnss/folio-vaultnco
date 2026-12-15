@@ -1,5 +1,119 @@
 [
   {
+    "at": "2026-12-15T13:54:22.209Z",
+    "ai": true,
+    "published": [
+      "frankchimero.com"
+    ],
+    "candidates": [
+      {
+        "url": "(discovery)",
+        "trace": [
+          {
+            "step": "discover",
+            "attempt": 1,
+            "result": "retry",
+            "reason": "unparseable reply: Unexpected end of JSON input",
+            "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+          },
+          {
+            "step": "discover",
+            "attempt": 2,
+            "result": "pass",
+            "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+          }
+        ]
+      },
+      {
+        "url": "andymccune.com",
+        "source": "sheet",
+        "outcome": "failed",
+        "reason": "no screenshot produced",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "pass"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 1,
+            "result": "retry",
+            "reason": "looks blank (1888 bytes)"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 2,
+            "result": "retry",
+            "reason": "no screenshot produced"
+          }
+        ]
+      },
+      {
+        "url": "minimalism.com",
+        "source": "sheet",
+        "outcome": "failed",
+        "reason": "looks blank (4178 bytes)",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "pass"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 1,
+            "result": "retry",
+            "reason": "looks blank (4144 bytes)"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 2,
+            "result": "retry",
+            "reason": "looks blank (4178 bytes)"
+          }
+        ]
+      },
+      {
+        "url": "frankchimero.com",
+        "source": "ai",
+        "outcome": "published",
+        "reason": "",
+        "review": {
+          "verdict": "accept",
+          "score": 9,
+          "kind": "personal",
+          "name": "Frank Chimero",
+          "reason": "Restrained typographic personal site with generous whitespace and simple navigation for designer and writer Frank Chimero.",
+          "model": "meta/muse-ember-1.1:free"
+        },
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "pass"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 1,
+            "result": "pass"
+          },
+          {
+            "step": "review",
+            "attempt": 1,
+            "result": "pass",
+            "model": "meta/muse-ember-1.1:free"
+          },
+          {
+            "step": "publish",
+            "attempt": 1,
+            "result": "pass"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "at": "2026-12-14T07:46:57.558Z",
     "ai": true,
     "published": [],
@@ -6016,52 +6130,6 @@
             "attempt": 1,
             "result": "pass",
             "model": "nvidia/nemotron-3.5-super-vl:free"
-          },
-          {
-            "step": "publish",
-            "attempt": 1,
-            "result": "pass"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "at": "2026-10-14T21:38:08.133Z",
-    "ai": true,
-    "published": [
-      "jasonjun.dev"
-    ],
-    "candidates": [
-      {
-        "url": "jasonjun.dev",
-        "source": "sheet",
-        "outcome": "published",
-        "reason": "",
-        "review": {
-          "verdict": "accept",
-          "score": 9,
-          "kind": "personal",
-          "name": "Jason Jun",
-          "reason": "A beautifully minimal personal site featuring clean typography, generous whitespace, and a single subtle interactive canvas element.",
-          "model": "dots-studio/dots-3-note-preview:free"
-        },
-        "trace": [
-          {
-            "step": "live",
-            "attempt": 1,
-            "result": "pass"
-          },
-          {
-            "step": "screenshot",
-            "attempt": 1,
-            "result": "pass"
-          },
-          {
-            "step": "review",
-            "attempt": 1,
-            "result": "pass",
-            "model": "dots-studio/dots-3-note-preview:free"
           },
           {
             "step": "publish",

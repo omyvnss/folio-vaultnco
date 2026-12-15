@@ -1,7 +1,7 @@
 {
-  "count": 131,
+  "count": 132,
   "total": 161,
-  "updated": "2026-12-08T06:05:42.964Z",
+  "updated": "2026-12-15T13:54:22.205Z",
   "sites": [
     {
       "url": "nilseller.com",
@@ -876,6 +876,14 @@
       "date": "2026-12-08",
       "added": "2026-12-08",
       "name": "Daniel Spatzek",
+      "source": "ai",
+      "score": 9
+    },
+    {
+      "url": "frankchimero.com",
+      "date": "2026-12-15",
+      "added": "2026-12-15",
+      "name": "Frank Chimero",
       "source": "ai",
       "score": 9
     }
