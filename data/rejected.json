@@ -155,5 +155,15 @@
     "step": "live",
     "reason": "dead (EAI_AGAIN)",
     "at": "2026-12-11T09:10:52.099Z"
+  },
+  "adactio.com": {
+    "step": "review",
+    "reason": "too much content for a minimal site (9049 words)",
+    "at": "2026-12-16T23:59:56.878Z"
+  },
+  "matthewstrom.com": {
+    "step": "live",
+    "reason": "redirects to another domain (mattstromawn.com)",
+    "at": "2026-12-16T23:59:57.107Z"
   }
 }

@@ -1,7 +1,7 @@
 {
-  "count": 132,
+  "count": 133,
   "total": 161,
-  "updated": "2026-12-15T13:54:22.205Z",
+  "updated": "2026-12-17T00:00:14.566Z",
   "sites": [
     {
       "url": "nilseller.com",
@@ -884,6 +884,14 @@
       "date": "2026-12-15",
       "added": "2026-12-15",
       "name": "Frank Chimero",
+      "source": "ai",
+      "score": 9
+    },
+    {
+      "url": "jxnblk.com",
+      "date": "2026-12-17",
+      "added": "2026-12-17",
+      "name": "Brent Jackson",
       "source": "ai",
       "score": 9
     }

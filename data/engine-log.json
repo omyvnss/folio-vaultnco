@@ -1,5 +1,151 @@
 [
   {
+    "at": "2026-12-17T00:00:14.569Z",
+    "ai": true,
+    "published": [
+      "jxnblk.com"
+    ],
+    "candidates": [
+      {
+        "url": "(discovery)",
+        "trace": [
+          {
+            "step": "discover",
+            "attempt": 1,
+            "result": "pass",
+            "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+          }
+        ]
+      },
+      {
+        "url": "andymccune.com",
+        "source": "sheet",
+        "outcome": "failed",
+        "reason": "no screenshot produced",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "pass"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 1,
+            "result": "retry",
+            "reason": "looks blank (1888 bytes)"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 2,
+            "result": "retry",
+            "reason": "no screenshot produced"
+          }
+        ]
+      },
+      {
+        "url": "minimalism.com",
+        "source": "sheet",
+        "outcome": "failed",
+        "reason": "looks blank (4178 bytes)",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "pass"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 1,
+            "result": "retry",
+            "reason": "looks blank (4144 bytes)"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 2,
+            "result": "retry",
+            "reason": "looks blank (4178 bytes)"
+          }
+        ]
+      },
+      {
+        "url": "adactio.com",
+        "source": "ai",
+        "outcome": "rejected",
+        "reason": "too much content for a minimal site (9049 words)",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "pass"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 1,
+            "result": "pass"
+          },
+          {
+            "step": "review",
+            "attempt": 1,
+            "result": "reject",
+            "reason": "too much content for a minimal site (9049 words)",
+            "model": "nvidia/nemotron-3.5-super-vl:free"
+          }
+        ]
+      },
+      {
+        "url": "matthewstrom.com",
+        "source": "ai",
+        "outcome": "rejected",
+        "reason": "redirects to another domain (mattstromawn.com)",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "reject",
+            "reason": "redirects to another domain (mattstromawn.com)"
+          }
+        ]
+      },
+      {
+        "url": "jxnblk.com",
+        "source": "ai",
+        "outcome": "published",
+        "reason": "",
+        "review": {
+          "verdict": "accept",
+          "score": 9,
+          "kind": "personal",
+          "name": "Brent Jackson",
+          "reason": "A highly minimal personal site with ample whitespace, restrained typography, and no ads or commercial elements, focusing on a design engineer's bio and work.",
+          "model": "nvidia/nemotron-3.5-super-vl:free"
+        },
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "pass"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 1,
+            "result": "pass"
+          },
+          {
+            "step": "review",
+            "attempt": 1,
+            "result": "pass",
+            "model": "nvidia/nemotron-3.5-super-vl:free"
+          },
+          {
+            "step": "publish",
+            "attempt": 1,
+            "result": "pass"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "at": "2026-12-16T08:29:35.020Z",
     "ai": true,
     "published": [],
@@ -6138,58 +6284,6 @@
           {
             "step": "screenshot",
             "attempt": 1,
-            "result": "pass"
-          },
-          {
-            "step": "review",
-            "attempt": 1,
-            "result": "pass",
-            "model": "nvidia/nemotron-3.5-super-vl:free"
-          },
-          {
-            "step": "publish",
-            "attempt": 1,
-            "result": "pass"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "at": "2026-10-16T21:03:23.869Z",
-    "ai": true,
-    "published": [
-      "somoscuchillo.com"
-    ],
-    "candidates": [
-      {
-        "url": "somoscuchillo.com",
-        "source": "sheet",
-        "outcome": "published",
-        "reason": "",
-        "review": {
-          "verdict": "accept",
-          "score": 8,
-          "kind": "studio",
-          "name": "Cuchillo",
-          "reason": "A restrained, typographic studio portfolio with ample whitespace and no ads or marketing clutter.",
-          "model": "nvidia/nemotron-3.5-super-vl:free"
-        },
-        "trace": [
-          {
-            "step": "live",
-            "attempt": 1,
-            "result": "pass"
-          },
-          {
-            "step": "screenshot",
-            "attempt": 1,
-            "result": "retry",
-            "reason": "no screenshot produced"
-          },
-          {
-            "step": "screenshot",
-            "attempt": 2,
             "result": "pass"
           },
           {
