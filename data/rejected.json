@@ -17,22 +17,22 @@
   "moodie.blog": {
     "step": "live",
     "reason": "dead (ENOTFOUND)",
-    "at": "2026-12-12T09:28:04.370Z"
+    "at": "2026-12-19T21:12:05.200Z"
   },
   "tino.works": {
     "step": "live",
     "reason": "HTTP 403",
-    "at": "2026-12-12T09:28:04.819Z"
+    "at": "2026-12-19T21:12:05.306Z"
   },
   "535.studio": {
     "step": "live",
     "reason": "dead (ENOTFOUND)",
-    "at": "2026-12-12T09:28:04.869Z"
+    "at": "2026-12-19T21:12:05.405Z"
   },
   "serhii.be": {
     "step": "live",
     "reason": "dead (ENOTFOUND)",
-    "at": "2026-12-12T09:28:05.198Z"
+    "at": "2026-12-19T21:12:05.552Z"
   },
   "zaidmukaddam.com": {
     "step": "live",
@@ -42,7 +42,7 @@
   "giteshsarvaiya.co": {
     "step": "live",
     "reason": "dead (ENOTFOUND)",
-    "at": "2026-12-12T09:28:05.247Z"
+    "at": "2026-12-19T21:12:05.610Z"
   },
   "chanhdai.com": {
     "step": "review",
