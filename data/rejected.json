@@ -52,7 +52,7 @@
   "6942020.xyz": {
     "step": "live",
     "reason": "HTTP 403",
-    "at": "2026-12-13T07:30:49.193Z"
+    "at": "2026-12-20T21:30:00.010Z"
   },
   "andrs.me": {
     "step": "live",
@@ -62,7 +62,7 @@
   "min.dpaulos.pt": {
     "step": "live",
     "reason": "dead (ENOTFOUND)",
-    "at": "2026-12-13T07:30:49.374Z"
+    "at": "2026-12-20T21:30:00.275Z"
   },
   "shadcn.com": {
     "step": "review",
@@ -118,17 +118,17 @@
   "parth.ski": {
     "step": "live",
     "reason": "dead (certificate)",
-    "at": "2026-12-12T09:28:32.987Z"
+    "at": "2026-12-20T21:30:18.955Z"
   },
   "hiasmir.com": {
     "step": "live",
     "reason": "HTTP 522",
-    "at": "2026-12-12T09:28:33.106Z"
+    "at": "2026-12-20T21:30:19.117Z"
   },
   "liams.life": {
     "step": "live",
     "reason": "HTTP 404",
-    "at": "2026-12-12T09:28:33.466Z"
+    "at": "2026-12-20T21:30:19.628Z"
   },
   "bmrks.com": {
     "step": "review",
