@@ -1,7 +1,7 @@
 {
-  "count": 134,
+  "count": 135,
   "total": 161,
-  "updated": "2026-12-19T21:12:28.767Z",
+  "updated": "2026-12-22T22:59:25.776Z",
   "sites": [
     {
       "url": "nilseller.com",
@@ -901,6 +901,14 @@
       "added": "2026-12-19",
       "name": "Andrés Martínez",
       "source": "sheet",
+      "score": 7
+    },
+    {
+      "url": "robinrendle.com",
+      "date": "2026-12-22",
+      "added": "2026-12-22",
+      "name": "Robin Rendle",
+      "source": "ai",
       "score": 7
     }
   ]
