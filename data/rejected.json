@@ -2,12 +2,12 @@
   "offscript.cc": {
     "step": "live",
     "reason": "dead (EPROTO)",
-    "at": "2026-12-16T08:29:22.816Z"
+    "at": "2026-12-23T22:51:43.488Z"
   },
   "prompt-files.com": {
     "step": "live",
     "reason": "dead (ENOTFOUND)",
-    "at": "2026-12-16T08:29:22.827Z"
+    "at": "2026-12-23T22:51:43.498Z"
   },
   "minnix.cv": {
     "step": "live",
@@ -79,7 +79,7 @@
   "alexnaghavi.com": {
     "step": "live",
     "reason": "parked / placeholder domain",
-    "at": "2026-12-16T08:29:23.305Z"
+    "at": "2026-12-23T22:51:43.797Z"
   },
   "thisispam.com": {
     "step": "review",
@@ -96,7 +96,7 @@
   "findaboxing.club": {
     "step": "live",
     "reason": "dead (ENOTFOUND)",
-    "at": "2026-12-16T08:29:32.498Z"
+    "at": "2026-12-23T22:51:56.944Z"
   },
   "thisisveryrude.com": {
     "step": "review",

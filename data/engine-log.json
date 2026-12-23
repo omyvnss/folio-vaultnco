@@ -1,5 +1,118 @@
 [
   {
+    "at": "2026-12-23T22:51:59.710Z",
+    "ai": true,
+    "published": [],
+    "candidates": [
+      {
+        "url": "offscript.cc",
+        "source": "sheet",
+        "outcome": "rejected",
+        "reason": "dead (EPROTO)",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "reject",
+            "reason": "dead (EPROTO)"
+          }
+        ]
+      },
+      {
+        "url": "prompt-files.com",
+        "source": "sheet",
+        "outcome": "rejected",
+        "reason": "dead (ENOTFOUND)",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "reject",
+            "reason": "dead (ENOTFOUND)"
+          }
+        ]
+      },
+      {
+        "url": "alexnaghavi.com",
+        "source": "sheet",
+        "outcome": "rejected",
+        "reason": "parked / placeholder domain",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "reject",
+            "reason": "parked / placeholder domain"
+          }
+        ]
+      },
+      {
+        "url": "andymccune.com",
+        "source": "sheet",
+        "outcome": "failed",
+        "reason": "no screenshot produced",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "pass"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 1,
+            "result": "retry",
+            "reason": "no screenshot produced"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 2,
+            "result": "retry",
+            "reason": "no screenshot produced"
+          }
+        ]
+      },
+      {
+        "url": "findaboxing.club",
+        "source": "sheet",
+        "outcome": "rejected",
+        "reason": "dead (ENOTFOUND)",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "reject",
+            "reason": "dead (ENOTFOUND)"
+          }
+        ]
+      },
+      {
+        "url": "minimalism.com",
+        "source": "sheet",
+        "outcome": "failed",
+        "reason": "looks blank (4178 bytes)",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "pass"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 1,
+            "result": "retry",
+            "reason": "no screenshot produced"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 2,
+            "result": "retry",
+            "reason": "looks blank (4178 bytes)"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "at": "2026-12-22T22:59:25.780Z",
     "ai": true,
     "published": [
@@ -6246,77 +6359,6 @@
           "kind": "studio",
           "name": "Joel Rosen",
           "reason": "Minimalist studio portfolio for Joel Rosen featuring generous whitespace, centered typography, and a clean project grid without ads or clutter.",
-          "model": "nvidia/nemotron-3.5-super-vl:free"
-        },
-        "trace": [
-          {
-            "step": "live",
-            "attempt": 1,
-            "result": "pass"
-          },
-          {
-            "step": "screenshot",
-            "attempt": 1,
-            "result": "pass"
-          },
-          {
-            "step": "review",
-            "attempt": 1,
-            "result": "pass",
-            "model": "nvidia/nemotron-3.5-super-vl:free"
-          },
-          {
-            "step": "publish",
-            "attempt": 1,
-            "result": "pass"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "at": "2026-10-23T21:21:21.995Z",
-    "ai": true,
-    "published": [
-      "fromthen.com"
-    ],
-    "candidates": [
-      {
-        "url": "jstn.net",
-        "source": "sheet",
-        "outcome": "failed",
-        "reason": "looks blank (3796 bytes)",
-        "trace": [
-          {
-            "step": "live",
-            "attempt": 1,
-            "result": "pass"
-          },
-          {
-            "step": "screenshot",
-            "attempt": 1,
-            "result": "retry",
-            "reason": "looks blank (3754 bytes)"
-          },
-          {
-            "step": "screenshot",
-            "attempt": 2,
-            "result": "retry",
-            "reason": "looks blank (3796 bytes)"
-          }
-        ]
-      },
-      {
-        "url": "fromthen.com",
-        "source": "sheet",
-        "outcome": "published",
-        "reason": "",
-        "review": {
-          "verdict": "accept",
-          "score": 9,
-          "kind": "studio",
-          "name": "From Then",
-          "reason": "A stark black background with white typography listing software brands, fitting the small studio criteria with no ads or clutter.",
           "model": "nvidia/nemotron-3.5-super-vl:free"
         },
         "trace": [
