@@ -1,5 +1,180 @@
 [
   {
+    "at": "2026-12-27T22:10:20.265Z",
+    "ai": true,
+    "published": [],
+    "candidates": [
+      {
+        "url": "535.studio",
+        "source": "sheet",
+        "outcome": "rejected",
+        "reason": "dead (ENOTFOUND)",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "reject",
+            "reason": "dead (ENOTFOUND)"
+          }
+        ]
+      },
+      {
+        "url": "serhii.be",
+        "source": "sheet",
+        "outcome": "rejected",
+        "reason": "dead (ENOTFOUND)",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "reject",
+            "reason": "dead (ENOTFOUND)"
+          }
+        ]
+      },
+      {
+        "url": "giteshsarvaiya.co",
+        "source": "sheet",
+        "outcome": "rejected",
+        "reason": "dead (ENOTFOUND)",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "reject",
+            "reason": "dead (ENOTFOUND)"
+          }
+        ]
+      },
+      {
+        "url": "6942020.xyz",
+        "source": "sheet",
+        "outcome": "rejected",
+        "reason": "HTTP 403",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "reject",
+            "reason": "HTTP 403"
+          }
+        ]
+      },
+      {
+        "url": "min.dpaulos.pt",
+        "source": "sheet",
+        "outcome": "rejected",
+        "reason": "dead (ENOTFOUND)",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "reject",
+            "reason": "dead (ENOTFOUND)"
+          }
+        ]
+      },
+      {
+        "url": "andymccune.com",
+        "source": "sheet",
+        "outcome": "failed",
+        "reason": "no screenshot produced",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "pass"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 1,
+            "result": "retry",
+            "reason": "looks blank (1888 bytes)"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 2,
+            "result": "retry",
+            "reason": "no screenshot produced"
+          }
+        ]
+      },
+      {
+        "url": "minimalism.com",
+        "source": "sheet",
+        "outcome": "failed",
+        "reason": "looks blank (4178 bytes)",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "pass"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 1,
+            "result": "retry",
+            "reason": "looks blank (4144 bytes)"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 2,
+            "result": "retry",
+            "reason": "looks blank (4178 bytes)"
+          }
+        ]
+      },
+      {
+        "url": "parth.ski",
+        "source": "sheet",
+        "outcome": "rejected",
+        "reason": "dead (certificate)",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "reject",
+            "reason": "dead (certificate)"
+          }
+        ]
+      },
+      {
+        "url": "hiasmir.com",
+        "source": "sheet",
+        "outcome": "rejected",
+        "reason": "HTTP 522",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "retry",
+            "reason": "HTTP 522"
+          },
+          {
+            "step": "live",
+            "attempt": 2,
+            "result": "retry",
+            "reason": "HTTP 522"
+          }
+        ]
+      },
+      {
+        "url": "liams.life",
+        "source": "sheet",
+        "outcome": "rejected",
+        "reason": "HTTP 404",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "reject",
+            "reason": "HTTP 404"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "at": "2026-12-26T21:43:26.293Z",
     "ai": true,
     "published": [
@@ -6116,168 +6291,6 @@
           {
             "step": "screenshot",
             "attempt": 1,
-            "result": "pass"
-          },
-          {
-            "step": "review",
-            "attempt": 1,
-            "result": "pass",
-            "model": "nvidia/nemotron-3.5-super-vl:free"
-          },
-          {
-            "step": "publish",
-            "attempt": 1,
-            "result": "pass"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "at": "2026-10-27T22:09:26.242Z",
-    "ai": true,
-    "published": [
-      "jstn.net"
-    ],
-    "candidates": [
-      {
-        "url": "moodie.blog",
-        "source": "sheet",
-        "outcome": "rejected",
-        "reason": "dead (ENOTFOUND)",
-        "trace": [
-          {
-            "step": "live",
-            "attempt": 1,
-            "result": "reject",
-            "reason": "dead (ENOTFOUND)"
-          }
-        ]
-      },
-      {
-        "url": "tino.works",
-        "source": "sheet",
-        "outcome": "rejected",
-        "reason": "HTTP 403",
-        "trace": [
-          {
-            "step": "live",
-            "attempt": 1,
-            "result": "reject",
-            "reason": "HTTP 403"
-          }
-        ]
-      },
-      {
-        "url": "535.studio",
-        "source": "sheet",
-        "outcome": "rejected",
-        "reason": "Client network socket disconnected before secure TLS connection was established",
-        "trace": [
-          {
-            "step": "live",
-            "attempt": 1,
-            "result": "retry",
-            "reason": "Client network socket disconnected before secure TLS connection was established"
-          },
-          {
-            "step": "live",
-            "attempt": 2,
-            "result": "retry",
-            "reason": "Client network socket disconnected before secure TLS connection was established"
-          }
-        ]
-      },
-      {
-        "url": "serhii.be",
-        "source": "sheet",
-        "outcome": "rejected",
-        "reason": "dead (ENOTFOUND)",
-        "trace": [
-          {
-            "step": "live",
-            "attempt": 1,
-            "result": "reject",
-            "reason": "dead (ENOTFOUND)"
-          }
-        ]
-      },
-      {
-        "url": "zaidmukaddam.com",
-        "source": "sheet",
-        "outcome": "rejected",
-        "reason": "HTTP 429",
-        "trace": [
-          {
-            "step": "live",
-            "attempt": 1,
-            "result": "reject",
-            "reason": "HTTP 429"
-          }
-        ]
-      },
-      {
-        "url": "giteshsarvaiya.co",
-        "source": "sheet",
-        "outcome": "rejected",
-        "reason": "dead (ENOTFOUND)",
-        "trace": [
-          {
-            "step": "live",
-            "attempt": 1,
-            "result": "reject",
-            "reason": "dead (ENOTFOUND)"
-          }
-        ]
-      },
-      {
-        "url": "andrs.me",
-        "source": "sheet",
-        "outcome": "rejected",
-        "reason": "Client network socket disconnected before secure TLS connection was established",
-        "trace": [
-          {
-            "step": "live",
-            "attempt": 1,
-            "result": "retry",
-            "reason": "Client network socket disconnected before secure TLS connection was established"
-          },
-          {
-            "step": "live",
-            "attempt": 2,
-            "result": "retry",
-            "reason": "Client network socket disconnected before secure TLS connection was established"
-          }
-        ]
-      },
-      {
-        "url": "jstn.net",
-        "source": "sheet",
-        "outcome": "published",
-        "reason": "",
-        "review": {
-          "verdict": "accept",
-          "score": 9,
-          "kind": "personal",
-          "name": "Justin Ouellette",
-          "reason": "Extremely minimal personal résumé site with zero scripts or images, relying entirely on typography and whitespace.",
-          "model": "nvidia/nemotron-3.5-super-vl:free"
-        },
-        "trace": [
-          {
-            "step": "live",
-            "attempt": 1,
-            "result": "pass"
-          },
-          {
-            "step": "screenshot",
-            "attempt": 1,
-            "result": "retry",
-            "reason": "looks blank (3754 bytes)"
-          },
-          {
-            "step": "screenshot",
-            "attempt": 2,
             "result": "pass"
           },
           {

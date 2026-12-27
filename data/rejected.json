@@ -27,12 +27,12 @@
   "535.studio": {
     "step": "live",
     "reason": "dead (ENOTFOUND)",
-    "at": "2026-12-19T21:12:05.405Z"
+    "at": "2026-12-27T22:09:52.426Z"
   },
   "serhii.be": {
     "step": "live",
     "reason": "dead (ENOTFOUND)",
-    "at": "2026-12-19T21:12:05.552Z"
+    "at": "2026-12-27T22:09:52.529Z"
   },
   "zaidmukaddam.com": {
     "step": "live",
@@ -42,7 +42,7 @@
   "giteshsarvaiya.co": {
     "step": "live",
     "reason": "dead (ENOTFOUND)",
-    "at": "2026-12-19T21:12:05.610Z"
+    "at": "2026-12-27T22:09:52.569Z"
   },
   "chanhdai.com": {
     "step": "review",
@@ -52,7 +52,7 @@
   "6942020.xyz": {
     "step": "live",
     "reason": "HTTP 403",
-    "at": "2026-12-20T21:30:00.010Z"
+    "at": "2026-12-27T22:09:52.635Z"
   },
   "andrs.me": {
     "step": "live",
@@ -62,7 +62,7 @@
   "min.dpaulos.pt": {
     "step": "live",
     "reason": "dead (ENOTFOUND)",
-    "at": "2026-12-20T21:30:00.275Z"
+    "at": "2026-12-27T22:09:52.791Z"
   },
   "shadcn.com": {
     "step": "review",
@@ -118,17 +118,17 @@
   "parth.ski": {
     "step": "live",
     "reason": "dead (certificate)",
-    "at": "2026-12-20T21:30:18.955Z"
+    "at": "2026-12-27T22:10:20.075Z"
   },
   "hiasmir.com": {
     "step": "live",
     "reason": "HTTP 522",
-    "at": "2026-12-20T21:30:19.117Z"
+    "at": "2026-12-27T22:10:20.181Z"
   },
   "liams.life": {
     "step": "live",
     "reason": "HTTP 404",
-    "at": "2026-12-20T21:30:19.628Z"
+    "at": "2026-12-27T22:10:20.248Z"
   },
   "bmrks.com": {
     "step": "review",
