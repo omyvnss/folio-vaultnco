@@ -1,5 +1,76 @@
 [
   {
+    "at": "2026-12-31T23:29:16.301Z",
+    "ai": true,
+    "published": [],
+    "candidates": [
+      {
+        "url": "andymccune.com",
+        "source": "sheet",
+        "outcome": "failed",
+        "reason": "no screenshot produced",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "pass"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 1,
+            "result": "retry",
+            "reason": "looks blank (1888 bytes)"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 2,
+            "result": "retry",
+            "reason": "no screenshot produced"
+          }
+        ]
+      },
+      {
+        "url": "minimalism.com",
+        "source": "sheet",
+        "outcome": "failed",
+        "reason": "looks blank (4178 bytes)",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "pass"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 1,
+            "result": "retry",
+            "reason": "looks blank (4144 bytes)"
+          },
+          {
+            "step": "screenshot",
+            "attempt": 2,
+            "result": "retry",
+            "reason": "looks blank (4178 bytes)"
+          }
+        ]
+      },
+      {
+        "url": "gav.space",
+        "source": "sheet",
+        "outcome": "rejected",
+        "reason": "redirects to another domain (gavinatkinson.com)",
+        "trace": [
+          {
+            "step": "live",
+            "attempt": 1,
+            "result": "reject",
+            "reason": "redirects to another domain (gavinatkinson.com)"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "at": "2026-12-30T23:32:49.025Z",
     "ai": true,
     "published": [],
@@ -6299,99 +6370,6 @@
           "kind": "portfolio",
           "name": "Craig Hooper",
           "reason": "A restrained typographic personal portfolio with ample whitespace, minimal navigation, and no ads or marketing clutter.",
-          "model": "nvidia/nemotron-3.5-super-vl:free"
-        },
-        "trace": [
-          {
-            "step": "live",
-            "attempt": 1,
-            "result": "pass"
-          },
-          {
-            "step": "screenshot",
-            "attempt": 1,
-            "result": "pass"
-          },
-          {
-            "step": "review",
-            "attempt": 1,
-            "result": "pass",
-            "model": "nvidia/nemotron-3.5-super-vl:free"
-          },
-          {
-            "step": "publish",
-            "attempt": 1,
-            "result": "pass"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "at": "2026-10-31T21:28:43.763Z",
-    "ai": true,
-    "published": [
-      "omercan.io"
-    ],
-    "candidates": [
-      {
-        "url": "6942020.xyz",
-        "source": "sheet",
-        "outcome": "rejected",
-        "reason": "HTTP 403",
-        "trace": [
-          {
-            "step": "live",
-            "attempt": 1,
-            "result": "reject",
-            "reason": "HTTP 403"
-          }
-        ]
-      },
-      {
-        "url": "thisispam.com",
-        "source": "sheet",
-        "outcome": "rejected",
-        "reason": "AI: Marketing-heavy agency landing page selling Shopify e-commerce and branding services, not a restrained personal portfolio.",
-        "review": {
-          "verdict": "reject",
-          "score": 4,
-          "kind": "studio",
-          "name": "Pam",
-          "reason": "Marketing-heavy agency landing page selling Shopify e-commerce and branding services, not a restrained personal portfolio.",
-          "model": "nvidia/nemotron-3.5-super-vl:free"
-        },
-        "trace": [
-          {
-            "step": "live",
-            "attempt": 1,
-            "result": "pass"
-          },
-          {
-            "step": "screenshot",
-            "attempt": 1,
-            "result": "pass"
-          },
-          {
-            "step": "review",
-            "attempt": 1,
-            "result": "reject",
-            "reason": "AI: Marketing-heavy agency landing page selling Shopify e-commerce and branding services, not a restrained personal portfolio.",
-            "model": "nvidia/nemotron-3.5-super-vl:free"
-          }
-        ]
-      },
-      {
-        "url": "omercan.io",
-        "source": "sheet",
-        "outcome": "published",
-        "reason": "",
-        "review": {
-          "verdict": "accept",
-          "score": 8,
-          "kind": "portfolio",
-          "name": "Omercan Balandi",
-          "reason": "Clean dark-mode personal portfolio with generous whitespace, restrained typography, and minimal elements focused on developer bio and projects.",
           "model": "nvidia/nemotron-3.5-super-vl:free"
         },
         "trace": [
